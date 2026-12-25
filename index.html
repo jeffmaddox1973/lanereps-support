@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaneReps Support | Practice and History</title>
+<style>
+* { box-sizing:border-box }
+body { margin:auto; max-width:52rem; padding:0 clamp(1rem,5vw,3rem); background:#081424; color:#ceddeb; font:1.075rem/1.65 system-ui,sans-serif; overflow-wrap:anywhere }
+header,nav,footer,.brand { display:flex; align-items:center; flex-wrap:wrap; gap:1rem }
+header,footer { justify-content:space-between; padding:1.2rem 0; border-bottom:1px solid #29415a }
+.brand { gap:.6rem; color:white; font-size:1.3rem; font-weight:800; letter-spacing:-.04em }
+.ball { width:1.55em; height:1.55em; background:#75f3c8; border-radius:50%; transform:rotate(-25deg) }
+.ball::before { content:''; display:block; width:.23em; height:.23em; background:#081424; border-radius:50%; margin:.32em 0 0 .46em; box-shadow:.42em 0 #081424,.21em .36em #081424 }
+a,.label,li::marker { color:#75f3c8; font-weight:650; text-underline-offset:.28em }
+a:hover { color:white } a:focus-visible { outline:3px solid white; outline-offset:5px }
+nav,footer { font-size:1rem } nav a { padding:.55rem 0 } [aria-current] { color:white; text-decoration:none }
+.label { margin:3rem 0 .4rem; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase }
+h1,h2,strong { color:#f6faff } h1,h2 { line-height:1.15; letter-spacing:-.035em; margin:0 }
+h1 { font-size:clamp(2rem,7vw,3.6rem) } h2 { font-size:1.4rem; margin-top:2rem }
+p { margin:.65rem 0 1rem } ol { padding-left:1.6rem } li { padding-left:.4rem; margin:.8rem 0 }
+.example { background:#112a40; border-left:.25rem solid #75f3c8; padding:1.2rem; border-radius:0 .8rem .8rem 0; margin-top:2rem }
+.example h2 { margin:0 } .example p:last-child { margin-bottom:0 }
+.frames { display:grid; grid-template-columns:repeat(10,1fr); gap:.28rem; margin:1rem 0 }
+.frames span { background:#75f3c8; color:#081424; text-align:center; border-radius:.25rem; font-weight:750; padding:.3rem 0 }
+.frames .no { background:#e0ecfa } .frames .skip { background:#29415a; color:white }
+footer { border-top:1px solid #29415a; border-bottom:none; margin:2.5rem 0; gap:.5rem }
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><span class="ball" aria-hidden="true"></span>LaneReps</div>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+<p class="label">LaneReps support</p>
+<h1>One cue, ten frames</h1>
+<p>Pick one thing you can check after each frame, like “Did I hold my finish?” You’re tracking the habit, not how many pins fell.</p>
+<h2>Practice a game</h2>
+<ol>
+<li>In <strong>Practice</strong>, choose one cue and tap <strong>Start game</strong>.</li>
+<li>After each frame, mark <strong>Yes</strong> if you followed the cue, <strong>No</strong> if you didn’t, or <strong>Skip</strong> if you’re unsure.</li>
+<li>Marked the wrong answer? Tap <strong>Undo</strong> to take back the last mark, then enter the correct one.</li>
+<li>After you mark the tenth frame, review your marks and tap <strong>Finish game</strong>.</li>
+</ol>
+<section class="example">
+<h2>How your percentage works</h2>
+<div class="frames" aria-hidden="true"><span>Y</span><span>Y</span><span class="no">N</span><span class="skip">–</span><span>Y</span><span>Y</span><span class="no">N</span><span>Y</span><span class="skip">–</span><span>Y</span></div>
+<p><strong>6 Yes, 2 No, 2 skips = 75%.</strong> Skips don’t count, so you followed your cue in 6 of the 8 frames you rated.</p>
+<p>If you skip all ten frames, there are no rated frames to calculate a percentage.</p>
+</section>
+<h2>Compare games</h2>
+<p>Open <strong>History</strong> to compare games played with the same cue. For example, compare today’s “Hold my finish” game with the last time you practiced that cue.</p>
+<h2>Remove a game</h2>
+<p><strong>Game in progress:</strong> In <strong>Practice</strong>, tap <strong>Discard</strong>, then tap <strong>Discard game</strong> to confirm.</p>
+<p><strong>Saved game:</strong> Find the game in <strong>History</strong>. Tap <strong>Delete game</strong> for that game, then tap <strong>Delete game</strong> again to confirm.</p>
+</main>
+<footer><strong>Need help with LaneReps?</strong><a href="mailto:jeflon73@gmail.com">jeflon73@gmail.com</a></footer>
+</body>
+</html>
